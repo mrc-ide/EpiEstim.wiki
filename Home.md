@@ -8,9 +8,10 @@ The underlying methods are described in two publications:
 * Cori A., et al. (2013). A New Framework and Software to Estimate Time-Varying Reproduction Numbers During Epidemics, American Journal of Epidemiology, 178(9):1505–1512. [https://doi.org/10.1093/aje/kwt133](https://doi.org/10.1093/aje/kwt133)
 * Thompson, R. N., et al. (2019). Improved inference of time-varying reproduction numbers during infectious disease outbreaks. Epidemics, 29, [100356]. [https://doi.org/10.1016/j.epidem.2019.100356](https://doi.org/10.1016/j.epidem.2019.100356)
 
-
-
-
+The methods are implemented in the following pieces of software:
+* R package `EpiEstim`, available on [Github](https://github.com/mrc-ide/EpiEstim) and on [CRAN](https://cran.r-project.org/web/packages/EpiEstim/index.html) 
+* [Web application](https://shiny.dide.imperial.ac.uk/epiestim/)
+* [Excel spreadsheet](http://tools.epidemiology.net/EpiEstim.xls)
 
 ## FAQ on EpiEstim
 
